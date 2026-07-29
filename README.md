@@ -131,22 +131,6 @@ Machine Learning model for predicting land prices using regression algorithms.
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yashkumarupes&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yashkumarupes&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashkumarupes&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 📫 Connect with Me
 
 📧 Email: yashkumar.29.26@gmail.com
